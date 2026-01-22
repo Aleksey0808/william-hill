@@ -81,8 +81,7 @@
           "ios": {
             "useFrameworks": "static",
             "forceStaticLinking": [
-              "RNFBApp",
-              "RNDateTimePicker"
+              "RNFBApp"
             ],
             "deploymentTarget": "15.1",
             "stripDebugSymbols": true,
