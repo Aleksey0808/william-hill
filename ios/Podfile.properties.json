@@ -4,6 +4,6 @@
   "newArchEnabled": "true",
   "ios.deploymentTarget": "15.1",
   "ios.useFrameworks": "static",
-  "ios.forceStaticLinking": "[\"RNFBApp\"]",
+  "ios.forceStaticLinking": "[\"RNFBApp\",\"RNDateTimePicker\"]",
   "apple.privacyManifestAggregationEnabled": "true"
 }
