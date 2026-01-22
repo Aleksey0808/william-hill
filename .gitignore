@@ -21,6 +21,7 @@ DerivedData
 .bundle
 
 /node_modules/
+/ios/Pods/
 /.android/
 /.expo/
 /.git/
@@ -42,3 +43,4 @@ vendor
 # @generated expo-cli sync-2b81b286409207a5da26e14c78851eb30d8ccbdb
 expo-env.d.ts
 # @end expo-clinode_modules
+node_modules
