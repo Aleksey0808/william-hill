@@ -12,7 +12,7 @@ import {
 } from 'react-native';
 import LinearGradient from 'react-native-linear-gradient'; 
 import { useSettings } from '../context/SettingsContext';
-import DateTimePickerModal from 'react-native-modal-datetime-picker';
+// import DateTimePickerModal from 'react-native-modal-datetime-picker';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 const SettingsScreen = ({ navigation }) => {
@@ -201,7 +201,7 @@ const SettingsScreen = ({ navigation }) => {
         <Text style={[styles.version, { color: colors.muted }]}>Split Pay v1.0.0</Text>
         <View style={{ height: 30 }} />
         {/* TIME PICKER */}
-        <DateTimePickerModal
+        {/* <DateTimePickerModal
           isVisible={pickerVisible}
           mode="time"
           date={timeToDate(reminderTime)}
@@ -214,7 +214,7 @@ const SettingsScreen = ({ navigation }) => {
           isDarkModeEnabled={isDark}
           confirmTextIOS="Save"
           cancelTextIOS="Cancel"
-        />
+        /> */}
       </ScrollView>
     </SafeAreaView>
   );
