@@ -12,14 +12,11 @@ import {
 } from 'react-native';
 import LinearGradient from 'react-native-linear-gradient'; 
 import { useSettings } from '../context/SettingsContext';
-// import DateTimePickerModal from 'react-native-modal-datetime-picker';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 const SettingsScreen = ({ navigation }) => {
   const scheme = useColorScheme();
   const isDark = scheme === 'dark';
-
-  const [pickerVisible, setPickerVisible] = useState(false);
 
   const {
     loaded,
@@ -73,25 +70,6 @@ const SettingsScreen = ({ navigation }) => {
         </Text>
       </View>
     );
-  };
-
-  const pad2 = (n) => String(n).padStart(2, '0');
-
-  const timeToDate = (time) => {
-    // time: 'HH:mm'
-    const [h, m] = (time || '09:00').split(':').map((x) => Number(x));
-    const d = new Date();
-    d.setHours(Number.isFinite(h) ? h : 9);
-    d.setMinutes(Number.isFinite(m) ? m : 0);
-    d.setSeconds(0);
-    d.setMilliseconds(0);
-    return d;
-  };
-
-  const dateToTime = (date) => {
-    const h = pad2(date.getHours());
-    const m = pad2(date.getMinutes());
-    return `${h}:${m}`;
   };
 
   const renderRow = ({ title, subtitle, right, onPress, disabled }) => {
@@ -179,11 +157,11 @@ const SettingsScreen = ({ navigation }) => {
           {renderRow({
             title: 'Daily reminder time',
             subtitle: notificationsEnabled
-              ? `Every day at ${reminderTime}`
+              ? `Every day at 09:00`
               : 'Enable notifications to set time',
-            right: <Text style={[styles.valueText, { color: colors.text }]}>{reminderTime}</Text>,
-            onPress: () => setPickerVisible(true),
-            disabled: !notificationsEnabled,
+            right: <Text style={[styles.valueText, { color: colors.text }]}>09:00</Text>,
+            onPress: undefined,      
+            disabled: true,           
           })}
         </View>
 
@@ -200,21 +178,6 @@ const SettingsScreen = ({ navigation }) => {
 
         <Text style={[styles.version, { color: colors.muted }]}>Split Pay v1.0.0</Text>
         <View style={{ height: 30 }} />
-        {/* TIME PICKER */}
-        {/* <DateTimePickerModal
-          isVisible={pickerVisible}
-          mode="time"
-          date={timeToDate(reminderTime)}
-          onConfirm={async (date) => {
-            const time = dateToTime(date);
-            await updateReminderTime(time);
-            setPickerVisible(false);
-          }}
-          onCancel={() => setPickerVisible(false)}
-          isDarkModeEnabled={isDark}
-          confirmTextIOS="Save"
-          cancelTextIOS="Cancel"
-        /> */}
       </ScrollView>
     </SafeAreaView>
   );
