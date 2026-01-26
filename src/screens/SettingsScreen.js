@@ -110,10 +110,9 @@ const SettingsScreen = ({ navigation }) => {
     <SafeAreaView style={[styles.container, { backgroundColor: colors.bg }]}>
       <ScrollView contentContainerStyle={styles.scroll}>
         {/* HEADER */}
-        <View style={[styles.headerCard, { backgroundColor: colors.card, borderColor: colors.border }]}>
+        {/* <View style={[styles.headerCard, { backgroundColor: colors.card, borderColor: colors.border }]}>
           <Text style={[styles.title, { color: colors.text }]}>Settings</Text>
 
-          {/* Profile */}
           <TouchableOpacity onPress={() => navigation.navigate('EditProfile')}>
             <View style={styles.profileCard}>
               {renderAvatar()}
@@ -124,7 +123,7 @@ const SettingsScreen = ({ navigation }) => {
               <Text style={styles.chevron}>›</Text>
             </View>
           </TouchableOpacity>
-        </View>
+        </View> */}
 
         {/* ACCOUNT */}
         <View style={[styles.section, { backgroundColor: colors.card, borderColor: colors.border }]}>
