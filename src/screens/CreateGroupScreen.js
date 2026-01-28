@@ -91,10 +91,10 @@ const CreateGroupScreen = ({ navigation }) => {
 
   const handleCreate = () => {
     const error = validate();
-    if (error) {
-      Alert.alert('Error', error);
-      return;
-    }
+  if (error) {
+    Alert.alert('', 'Add a participant to continue');
+    return;
+  }
 
     const cleanMembers = members
       .map((m) => m.trim())
