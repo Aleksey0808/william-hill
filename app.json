@@ -20,6 +20,8 @@
         "UIBackgroundModes": [
           "remote-notification"
         ],
+        "NSLocationWhenInUseUsageDescription": "We use your location to personalize recommendations and improve your app experience.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location in the background to provide links and relevant offers.",
         "NSUserTrackingUsageDescription": "This app does not collect or share personal data. Tracking permissions may be requested by third-party libraries such as Firebase and AppsfFyer for attribution or analytics purposes.",
         "NSUserNotificationsUsageDescription": "We'll send you a daily reminder to do a good deed. Enable notifications so you don't miss it ✨",
         "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",

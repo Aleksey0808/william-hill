@@ -47,6 +47,10 @@
     </dict>
     <key>NSCameraUsageDescription</key>
     <string>This app requires access to the camera to be used inside WebView.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>We use your location in the background to provide links and relevant offers.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>We use your location to personalize recommendations and improve your app experience.</string>
     <key>NSMicrophoneUsageDescription</key>
     <string>This app requires access to the microphone for audio/video usage inside WebView.</string>
     <key>NSPhotoLibraryAddUsageDescription</key>
