@@ -9,6 +9,7 @@ import { initNotifications } from './src/helpers/notifeeNotifications';
 import { navigationRef, replace } from './navigationRef';
 import { AppProvider } from './src/context/AppContext';
 import { SettingsProvider } from './src/context/SettingsContext';
+import { requestTrackingPermissionsAsync } from "expo-tracking-transparency";
 
 import PreviewScreen from './src/screens/PreviewScreen';
 import WelcomeScreen from './src/screens/WelcomeScreen';
@@ -72,6 +73,18 @@ const TabNavigator = () => {
 };
 
 export default function App() {
+
+  const getPermission = async () => {
+    if (AppState.currentState === "active") {
+      await requestTrackingPermissionsAsync();
+    } else {
+      setTimeout(() => getPermission(), 100);
+    }
+  };
+
+  useEffect(() => {
+    getPermission();
+  }, []);
 
   useEffect(() => {
     initNotifications();

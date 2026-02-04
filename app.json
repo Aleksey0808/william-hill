@@ -3,7 +3,7 @@
     "name": "William Split",
     "slug": "williamhillsplitter",
     "scheme": "williamhillsplitter",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "default",
     "icon": "./assets/logoIos.png",
     "userInterfaceStyle": "light",
@@ -20,6 +20,7 @@
         "UIBackgroundModes": [
           "remote-notification"
         ],
+        "NSUserTrackingUsageDescription": "This app does not collect or share personal data. Tracking permissions may be requested by third-party libraries such as Firebase and AppsfFyer for attribution or analytics purposes.",
         "NSUserNotificationsUsageDescription": "We'll send you a daily reminder to do a good deed. Enable notifications so you don't miss it ✨",
         "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
         "NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
@@ -76,6 +77,12 @@
         }
       ],
       [
+        "expo-tracking-transparency",
+        {
+          "userTrackingPermission": "This identifier will be used to deliver personalized ads to you."
+        }
+      ],
+      [
         "expo-build-properties",
         {
           "ios": {
@@ -105,7 +112,8 @@
             "enableMinifyInReleaseBuilds": true
           }
         }
-      ]
+      ],
+      "react-native-appsflyer"
     ],
     "extra": {
       "eas": {
