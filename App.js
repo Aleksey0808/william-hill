@@ -24,6 +24,7 @@ import SettlementFlowScreen from './src/screens/SettlementFlowScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
 import ProfileScreen from './src/screens/ProfileScreen';
 import EditProfileScreen from './src/screens/EditProfileScreen';
+import GameScreen from './src/screens/GameScreen';
 
 const Stack = createStackNavigator();
 const Tab = createBottomTabNavigator();
@@ -31,6 +32,7 @@ const Tab = createBottomTabNavigator();
 const home = require("./assets/tab/home.png");
 const activity = require("./assets/tab/activity.png");
 const settle = require("./assets/tab/settle.png");
+const game = require("./assets/tab/game.png");
 const settings = require("./assets/tab/settings.png");
 
 const TabNavigator = () => {
@@ -47,6 +49,8 @@ const TabNavigator = () => {
             icon = activity;
           } else if (route.name === 'Settlements') {
             icon = settle;
+          } else if (route.name === 'Game') {
+            icon = game;
           } else if (route.name === 'Settings') {
             icon = settings;
           }
@@ -67,6 +71,7 @@ const TabNavigator = () => {
       <Tab.Screen name="HomeTab" component={HomeScreen} options={{ headerShown: false, tabBarLabel: 'Home', }} />
       <Tab.Screen name="Activity" component={ActivityScreen} options={{ headerShown: false, tabBarLabel: 'Activity', }} />
       <Tab.Screen name="Settlements" component={SettlementsScreen} options={{ headerShown: false, tabBarLabel: 'Settie', }} />
+      <Tab.Screen name="Game" component={GameScreen} options={{ headerShown: false, tabBarLabel: 'Game', }} />
       <Tab.Screen name="Settings" component={SettingsScreen} options={{ headerShown: false, tabBarLabel: 'Settings', }} />
     </Tab.Navigator>
   );

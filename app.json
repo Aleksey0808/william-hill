@@ -3,7 +3,7 @@
     "name": "William Split",
     "slug": "williamhillsplitter",
     "scheme": "williamhillsplitter",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "default",
     "icon": "./assets/logoIos.png",
     "userInterfaceStyle": "light",

@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "729149925990",
+    "project_id": "william-hill-splitter",
+    "storage_bucket": "william-hill-splitter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729149925990:android:9aac2f5b461040f7349ba7",
+        "android_client_info": {
+          "package_name": "com.wiilliaammhiillssplitteer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDp7FyJArx2__cqfHa11IlG9O8rW-JnaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729149925990:android:59e0d85d71cec2a4349ba7",
+        "android_client_info": {
+          "package_name": "com.wiillliammhiillsplitterr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDp7FyJArx2__cqfHa11IlG9O8rW-JnaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729149925990:android:0248735427195ec2349ba7",
+        "android_client_info": {
+          "package_name": "com.wwilliiaamhhilssplliitterr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDp7FyJArx2__cqfHa11IlG9O8rW-JnaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
